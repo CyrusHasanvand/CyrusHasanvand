@@ -14,5 +14,9 @@ How to reach me: [Personal Website](https://cyrushasanvand.github.io/)
 ### 📈 Top Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CyrusHasanvand&layout=compact)
 
+## Recent Work
+
+**[MaktabSharif AI Bootcamp](https://github.com/Maktab-Sharif-145/MaktabSharif-AI-Bootcamp)**  
+  Senior Mentor at Maktab Sharif.
 
 ✨ Always learning, always building.
